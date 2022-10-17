@@ -10,5 +10,6 @@ A composite key that contains one foreign key - Compound key
 Create a key when there's no key in the original data - Surrogate key
 
 DDL - Data Definition Language: create, alter, drop
+DML - Data Manipulation Language: insert, retrieve, update, delete
 
 
